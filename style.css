@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: rgba(216, 112, 147, 0.794) rgba(218, 49, 134, 0.596)pink ;
+    padding: 20px;
+  }
+  
+  h2 {
+    color: #333;
+  }
+  
+  #chat {
+    background:whitesmoke;
+    border-radius: 10px;
+    padding: 15px;
+    max-width: 600px;
+    height: 300px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  p.user {
+    color: blue;
+  }
+  
+  p.bot {
+    color: green;
+  }
+  
+  button {
+    padding: 10px 20px;
+    background: #007bff;
+    color:rgba(255, 192, 203, 0.564) rgba(223, 69, 162, 0.811);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
